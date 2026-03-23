@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Faye Torres | The Happy Project</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "sage": "#8FA98F",
+              "sage-dark": "#6B8B6B",
+              "sage-light": "#B5C9B5",
+              "cream": "#FDFBF7",
+              "cream-dark": "#F5F0E6",
+              "error": "#ba1a1a",
+              "on-tertiary-container": "#503037",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed-variant": "#354c37",
+              "surface-dim": "#d8dad9",
+              "surface-bright": "#f8faf8",
+              "outline-variant": "#c3c8bf",
+              "outline": "#737971",
+              "surface-container-low": "#f2f4f2",
+              "secondary-fixed": "#cbebca",
+              "tertiary-fixed": "#ffd9e0",
+              "primary-fixed": "#ceeacd",
+              "surface": "#f8faf8",
+              "on-tertiary-fixed-variant": "#5f3d45",
+              "on-secondary-fixed-variant": "#324d35",
+              "primary-fixed-dim": "#b3ceb2",
+              "secondary-container": "#cbebca",
+              "on-background": "#191c1b",
+              "inverse-on-surface": "#eff1ef",
+              "surface-container-highest": "#e1e3e1",
+              "primary-container": "#8fa98f",
+              "inverse-primary": "#b3ceb2",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed": "#2e131a",
+              "surface-variant": "#e1e3e1",
+              "surface-container": "#eceeec",
+              "tertiary-container": "#c397a0",
+              "on-secondary-fixed": "#06210d",
+              "on-surface": "#191c1b",
+              "on-tertiary": "#ffffff",
+              "on-surface-variant": "#434842",
+              "tertiary": "#79545d",
+              "background": "#f8faf8",
+              "inverse-surface": "#2e3130",
+              "secondary": "#49654c",
+              "error-container": "#ffdad6",
+              "on-primary-container": "#273e2a",
+              "primary": "#4c644e",
+              "surface-tint": "#4c644e",
+              "secondary-fixed-dim": "#afcfaf",
+              "on-secondary-container": "#4f6b51",
+              "tertiary-fixed-dim": "#eabac4",
+              "on-error-container": "#93000a",
+              "on-primary-fixed": "#0a200e",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #FDFBF7; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(16px); }
+        .botanical-shadow { shadow-[0_12px_40px_rgba(76,100,78,0.08)]; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl shadow-[0_12px_40px_rgba(76,100,78,0.08)]">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<img src="/Users/jarvis/.openclaw/workspace/happy-project-logo-transparent.png" alt="The Happy Project" class="h-12 w-auto"/>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#4c644e] font-semibold hover:scale-105 transition-transform duration-300" href="#">Home</a>
+<a class="text-slate-400 hover:text-[#4c644e] transition-colors" href="#who-is-faye">About</a>
+<a class="text-slate-400 hover:text-[#4c644e] transition-colors" href="#testimonials">Stories</a>
+<a class="text-slate-400 hover:text-[#4c644e] transition-colors" href="#contact">Contact</a>
+</div>
+<a href="#contact" class="bg-[#8FA98F] text-white px-6 py-2 rounded-full font-medium hover:scale-105 active:scale-95 transition-all duration-300 shadow-md">
+                Book a Call
+            </a>
+</div>
+</nav>
+<main class="pt-24 overflow-x-hidden">
+<!-- Hero Section -->
+<section class="relative px-6 py-20 md:py-32 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 space-y-8 z-10">
+<span class="label-md uppercase tracking-[0.15em] text-sage-dark font-bold text-xs">The Happy Project</span>
+<h1 class="font-headline text-4xl md:text-6xl text-on-surface leading-tight">
+                    Meet the Filipino Mom Who Built a <span class="italic text-primary-container">7-Figure Business</span> — Without Quitting Her Day Job
+                </h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-xl leading-relaxed">
+                    Faye Torres helped thousands of Filipino families create time freedom and extra income. Now she helps ambitious parents do the same — one conversation at a time.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a href="#contact" class="bg-[#8FA98F] text-white px-10 py-4 rounded-full text-lg font-semibold hover:scale-105 transition-transform duration-300 shadow-lg text-center">
+                        Book a Free Strategy Call
+                    </a>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-700">
+<img alt="Faye Torres - Filipino entrepreneur" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 rounded-lg overflow-hidden border-8 border-white shadow-xl -rotate-6 hidden md:block">
+<img alt="Family lifestyle" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400&q=80"/>
+</div>
+</div>
+</section>
+<!-- Who Is Faye Torres -->
+<section class="bg-cream-dark py-32 rounded-t-[4rem]" id="who-is-faye">
+<div class="max-w-5xl mx-auto px-6 text-center space-y-12">
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface">Who Is Faye Torres?</h2>
+<p class="text-body text-xl text-on-surface-variant leading-relaxed max-w-3xl mx-auto">
+                    She's a wife. A mom of two. A former advertising professional who immigrated from the Philippines to Canada. She's also built a 7-figure business — not by quitting her job, but by building <span class="text-primary font-semibold">systems that work while she sleeps.</span>
+                </p>
+</div>
+</section>
+<!-- The Problem She Solves -->
+<section class="py-32 px-6 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-xl space-y-4">
+<span class="text-sage-dark font-bold tracking-widest text-xs uppercase">The Struggle Is Real</span>
+<h2 class="font-headline text-4xl md:text-5xl">You've probably felt this:</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-white p-10 rounded-lg flex flex-col justify-between shadow-[0_12px_40px_rgba(76,100,78,0.04)] hover:shadow-xl transition-all duration-500">
+<div class="space-y-6">
+<span class="material-symbols-outlined text-4xl text-sage" data-icon="schedule">schedule</span>
+<h3 class="font-headline text-2xl">Working Hard</h3>
+<p class="text-on-surface-variant leading-relaxed">You're doing everything "right." Working long hours. Giving your best to your job.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-cream p-10 rounded-lg flex flex-col justify-between transition-all duration-500">
+<div class="space-y-6">
+<span class="material-symbols-outlined text-4xl text-sage" data-icon="volunteer_activism">volunteer_activism</span>
+<h3 class="font-headline text-2xl">Sacrificing Time</h3>
+<p class="text-on-surface-variant">Sending money home. Putting family first. But something still feels... off.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-10 rounded-lg flex flex-col justify-between transition-all duration-500">
+<div class="space-y-6">
+<span class="material-symbols-outlined text-4xl text-sage" data-icon="help">help</span>
+<h3 class="font-headline text-2xl">Something's Missing</h3>
+<p class="text-on-surface-variant text-sm">Despite all the sacrifice, there's a lingering feeling that there should be more.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- The Happy Project System -->
+<section class="bg-[#ceeacd]/30 py-32">
+<div class="max-w-5xl mx-auto px-6 text-center space-y-12">
+<span class="text-sage-dark font-bold tracking-widest text-xs uppercase">The Solution</span>
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface">What People Discover With Faye</h2>
+<p class="text-body text-xl text-on-surface-variant leading-relaxed max-w-3xl mx-auto">
+                    It's not about working more hours. It's not about "networking" your friends. It's about building a <span class="text-primary font-semibold">system</span> — one that creates income without trapping you. Faye calls it: <span class="italic text-sage-dark font-bold">The Happy Project System.</span>
+                </p>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-surface py-32" id="testimonials">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="font-headline text-4xl md:text-5xl mb-4">Voices of Transformation</h2>
+<p class="text-primary font-medium">Stories from the Happy Project community.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg space-y-6 shadow-[0_12px_40px_rgba(76,100,78,0.04)] relative">
+<div class="flex gap-1 text-primary-container">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant leading-relaxed">"Faye doesn't just teach you business. She teaches you how to think about business."</p>
+<div class="flex items-center gap-4 pt-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-container">
+<img alt="Sarah" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80"/>
+</div>
+<div>
+<h5 class="font-bold text-sm">Sarah</h5>
+<p class="text-xs text-slate-400">Toronto</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg space-y-6 shadow-[0_12px_40px_rgba(76,100,78,0.04)] mt-8 md:mt-0 border-t-4 border-primary-container">
+<div class="flex gap-1 text-primary-container">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant leading-relaxed">"I was skeptical at first. But within 3 months, I had my first passive income stream."</p>
+<div class="flex items-center gap-4 pt-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-container">
+<img alt="Mark" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80"/>
+</div>
+<div>
+<h5 class="font-bold text-sm">Mark</h5>
+<p class="text-xs text-slate-400">Vancouver</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg space-y-6 shadow-[0_12px_40px_rgba(76,100,78,0.04)]">
+<div class="flex gap-1 text-primary-container">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant leading-relaxed">"She gets it. She's a mom. She's been through the struggle."</p>
+<div class="flex items-center gap-4 pt-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-container">
+<img alt="Ana" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80"/>
+</div>
+<div>
+<h5 class="font-bold text-sm">Ana</h5>
+<p class="text-xs text-slate-400">Manila</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Future Pacing -->
+<section class="py-32 bg-[#ceeacd]/30">
+<div class="max-w-4xl mx-auto px-6 text-center space-y-12">
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface leading-tight">What if...</h2>
+<div class="grid md:grid-cols-2 gap-8 text-left">
+<div class="bg-white p-8 rounded-lg shadow-lg">
+<span class="material-symbols-outlined text-3xl text-sage mb-4 block" data-icon="wb_sunny">wb_sunny</span>
+<h3 class="font-headline text-xl mb-2">You woke up knowing you have a business that's working — even when you're not?</h3>
+</div>
+<div class="bg-white p-8 rounded-lg shadow-lg">
+<span class="material-symbols-outlined text-3xl text-sage mb-4 block" data-icon="account_balance_wallet">account_balance_wallet</span>
+<h3 class="font-headline text-xl mb-2">You had extra income coming in, without trading more of your time?</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Ready to Talk -->
+<section class="py-32 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+<div class="space-y-8">
+<h2 class="font-headline text-4xl md:text-5xl">Ready to Talk?</h2>
+<p class="text-on-surface-variant text-lg">Faye offers free strategy calls. On the call:</p>
+<ul class="space-y-4 text-on-surface-variant">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-sage" data-icon="check_circle">check_circle</span> Understand your situation</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-sage" data-icon="check_circle">check_circle</span> Identify paths forward</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-sage" data-icon="check_circle">check_circle</span> Honest feedback</li>
+</ul>
+<p class="text-on-surface-variant text-lg italic mt-4">No pressure. No pitch. Just conversation.</p>
+</div>
+<div class="bg-white p-10 rounded-lg shadow-[0_30px_60px_-15px_rgba(76,100,78,0.15)]">
+<form class="space-y-6">
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-sage-dark mb-2">Name</label>
+<input class="w-full border-none bg-surface-container rounded-sm focus:ring-2 focus:ring-sage p-4 transition-all" placeholder="Enter your full name" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-sage-dark mb-2">Email</label>
+<input class="w-full border-none bg-surface-container rounded-sm focus:ring-2 focus:ring-sage p-4 transition-all" placeholder="name@email.com" type="email"/>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-sage-dark mb-2">What's your biggest challenge?</label>
+<textarea class="w-full border-none bg-surface-container rounded-sm focus:ring-2 focus:ring-sage p-4 transition-all" placeholder="Tell us about your situation..." rows="3"></textarea>
+</div>
+<button class="w-full bg-[#8FA98F] text-white py-5 rounded-full text-lg font-bold hover:scale-[1.02] active:scale-[0.98] transition-all shadow-lg mt-4" type="submit">
+                        Book Your Free Strategy Call
+                    </button>
+</form>
+</div>
+</section>
+<!-- Soft Close -->
+<section class="py-20 bg-cream text-center">
+<div class="max-w-2xl mx-auto px-6 space-y-6">
+<p class="text-xl text-on-surface-variant">You don't need another course. You need clarity — and a system that works.</p>
+<p class="text-2xl font-headline text-on-surface">Faye can help with both.</p>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-20 bg-[#8FA98F] text-white text-center">
+<div class="max-w-3xl mx-auto px-6 space-y-10">
+<h2 class="font-headline text-4xl md:text-6xl">Let's Start the Conversation</h2>
+<a href="#contact" class="inline-block bg-white text-[#8FA98F] px-12 py-5 rounded-full text-xl font-bold hover:scale-105 active:scale-95 transition-all shadow-2xl">
+                    Book Your Free Strategy Call
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[2rem] bg-[#f2f4f2]">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 gap-6 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<img src="/Users/jarvis/.openclaw/workspace/happy-project-logo-transparent.png" alt="The Happy Project" class="h-8 w-auto"/>
+</div>
+<div class="flex gap-8">
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-tight text-slate-500 hover:text-[#8FA98F] transition-colors" href="#who-is-faye">About</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-tight text-slate-500 hover:text-[#8FA98F] transition-colors" href="#testimonials">Stories</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-tight text-slate-500 hover:text-[#8FA98F] transition-colors" href="#contact">Contact</a>
+</div>
+<div class="font-['Plus_Jakarta_Sans'] text-xs tracking-tight text-slate-400">
+                © 2024 The Happy Project. All rights reserved.
+            </div>
+</div>
+</footer>
+</body>
+</html>
